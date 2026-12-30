@@ -1,7 +1,6 @@
 title: Bo (Bryan) Cao
 name: Bo (Bryan) Cao
-description: Ph.D. Candidate @ Stony Brook University | Multimodal AI • Efficient
-  ML • Embodied Navigation
+description: Ph.D. in Computer Science | Multimodal AI • Spatial Intelligence • Efficient ML
 url: https://bryanbocao.github.io
 baseurl: ''
 repository: bryanbocao/bryanbocao.github.io
@@ -13,9 +12,8 @@ plugins:
 author:
   name: Bo (Bryan) Cao
   avatar: /BryanBoCao_profile.jpg
-  bio: Ph.D. candidate (Stony Brook University). Multimodal AI, efficient ML, and
-    embodied visual navigation. Research Intern/Co-op @ Nokia Bell Labs (Jun 2021
-    – Fall 2025).
+  bio: Ph.D. in Computer Science from Stony Brook University. I study multimodal
+    learning, spatial intelligence, and efficient machine learning.
   location: New York, USA
   email: boccao [at] cs.stonybrook [dot] edu
   links:

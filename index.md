@@ -6,24 +6,22 @@ author_profile: true
 
 ## Research
 
-I work on **multimodal learning (vision + IMU + Wi‑Fi FTM + text)**, **efficient machine learning** (few‑class evaluation, pruning, model selection), and **robot visual navigation** (hierarchical RL, metric learning).
+I combine visual, inertial, and wireless sensor data to reconstruct trajectories, estimate human pose, and help robots navigate. I also develop methods for selecting, pruning, and merging neural networks for applications that need to recognize only a few classes.
 
 ### Current focus
-- Vision–wireless identity association & cross‑modal trajectory reconstruction
-- Embodied navigation: representation learning and mapping
-- Efficient AI/ML: Few‑class regime (benchmark tooling + dataset difficulty measurement), model pruning/merging
+- Multimodal learning and sensor fusion for spatial intelligence
+- Trajectory reconstruction from IMU and Wi‑Fi fine time measurements
+- Full-body pose estimation from a small number of inertial sensors
+- Few-class evaluation, model selection, and teacher-guided model merging
 
-### Affiliations
-- Ph.D. Candidate, Stony Brook University  
-- Research Intern/Co‑op, Nokia Bell Labs (Jun 2021 – Fall 2025)  
+### Industry experience
+- **Cartesian Systems** — Machine Learning Scientist (Aug–Dec 2026)
+- **Nokia Bell Labs** — Research Intern/Co‑op (Jun 2021–Dec 2025)
 
 ---
 
 ## Education
-- **Stony Brook University** — Ph.D. in Computer Science (2026 expected)  
-- **University of Colorado Boulder** — M.S. in Computer Science (2018)  
-
-## Interests
-- Multimodal learning (vision + IMU + Wi‑Fi + text)  
-- Few‑class evaluation and efficient inference  
-- Robot learning and visual navigation  
+- **Stony Brook University** — Ph.D. in Computer Science (2026)
+- **University of Colorado Boulder** — M.S. in Computer Science (2018)
+- **University of Sheffield** — M.Sc. in Software Systems and Internet Technology (2013)
+- **Guangdong University of Technology** — B.Eng. in Computer Science and Technology (2011)

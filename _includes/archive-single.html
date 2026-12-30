@@ -44,8 +44,6 @@ Support teaser in either:
     <a class="pubrow__thumb" href="{{ post.url | relative_url }}" aria-label="{{ post.title }}">
       <img src="{{ teaser_url | relative_url }}" alt="">
     </a>
-  {% else %}
-    <div class="pubrow__thumb pubrow__thumb--empty" aria-hidden="true"></div>
   {% endif %}
 
   <div class="pubrow__main">
@@ -67,7 +65,7 @@ Support teaser in either:
       <p class="archive__item-excerpt page__meta pub__meta">
         {% if post.venue %}{{ post.venue }}{% endif %}
         {% if post.venue and post.date %} · {% endif %}
-        {% if post.date %}{{ post.date | date: "%Y" }}{% endif %}
+        {% if post.publication_year %}{{ post.publication_year }}{% elsif post.date %}{{ post.date | date: "%Y" }}{% endif %}
       </p>
     {% endif %}
 

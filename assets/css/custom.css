@@ -12,9 +12,12 @@
   margin-bottom: 1.4rem;
 }
 
+.pubrow__main:only-child {
+  grid-column: 1 / -1;
+}
+
 /* Fixed thumbnail size for consistency */
-.pubrow__thumb,
-.pubrow__thumb--empty {
+.pubrow__thumb {
   width: 150px;
   height: 96px;                 /* <<< consistent height for every item */
   border-radius: 12px;
@@ -81,8 +84,7 @@
     grid-template-columns: 1fr;
     row-gap: 0.65rem;
   }
-  .pubrow__thumb,
-  .pubrow__thumb--empty {
+  .pubrow__thumb {
     width: 100%;
     height: 180px;
   }

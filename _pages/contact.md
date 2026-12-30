@@ -9,4 +9,4 @@ author_profile: true
 - **GitHub:** [github.com/bryanbocao](https://github.com/bryanbocao)  
 - **LinkedIn:** [linkedin.com/in/bryanbocao](https://www.linkedin.com/in/bryanbocao)  
 
-If you’d like to chat about **multimodal AI**, **efficient ML**, or **embodied navigation**, feel free to reach out.
+If you’d like to chat about **multimodal AI**, **spatial intelligence**, or **efficient ML**, feel free to reach out.
